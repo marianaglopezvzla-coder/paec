@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Proyecto Construcción - COBACH</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#e5e5e5;
+    color:#333;
+    line-height:1.6;
+}
+
+/* ===== BANNER ===== */
+
+.banner{
+    height:100vh;
+    background:
+    linear-gradient(rgba(40,40,40,0.65), rgba(40,40,40,0.65)),
+    url("fondo.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.overlay{
+    max-width:900px;
+    animation:entrada 1.5s ease;
+}
+
+.logo{
+    width:180px;
+    margin-bottom:25px;
+    border-radius:15px;
+    background:white;
+    padding:10px;
+}
+
+.banner h1{
+    font-size:80px;
+    color:#ffb300;
+    margin-bottom:10px;
+    letter-spacing:4px;
+}
+
+.subtitulo{
+    font-size:30px;
+    margin-bottom:20px;
+    font-weight:bold;
+}
+
+.descripcion-banner{
+    font-size:20px;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+
+.boton{
+    display:inline-block;
+    background:#ffb300;
+    color:#222;
+    padding:15px 35px;
+    border-radius:40px;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.boton:hover{
+    background:#ffd54f;
+    transform:scale(1.05);
+}
+
+@keyframes entrada{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* ===== NAV ===== */
+
+nav{
+    background:#424242;
+    padding:18px;
+    text-align:center;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 18px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffca28;
+}
+
+/* ===== SECCIONES ===== */
+
+section{
+    padding:70px 10%;
+}
+
+.titulo{
+    text-align:center;
+    margin-bottom:40px;
+    color:#424242;
+    font-size:38px;
+}
+
+/* ===== TARJETAS ===== */
+
+.card{
+    background:white;
+    padding:35px;
+    border-left:8px solid #ffb300;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    margin-bottom:40px;
+}
+
+.card ul{
+    padding-left:25px;
+}
+
+.card li{
+    margin-bottom:15px;
+    font-size:18px;
+}
+
+/* ===== HERO ===== */
+
+.hero{
+    background:white;
+    border-radius:20px;
+    padding:45px;
+    text-align:center;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+.hero h2{
+    color:#ffb300;
+    margin-bottom:20px;
+    font-size:40px;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+/* ===== GALERIA ===== */
+
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(280px,1fr));
+    gap:25px;
+}
+
+.foto{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.foto:hover{
+    transform:translateY(-5px);
+}
+
+.foto img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.descripcion{
+    padding:18px;
+}
+
+.descripcion h3{
+    color:#ffb300;
+    margin-bottom:10px;
+}
+
+/* ===== FOOTER ===== */
+
+footer{
+    background:#424242;
+    color:white;
+    text-align:center;
+    padding:35px;
+    margin-top:40px;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media(max-width:768px){
+
+    .banner h1{
+        font-size:50px;
+    }
+
+    .subtitulo{
+        font-size:22px;
+    }
+
+    .descripcion-banner{
+        font-size:16px;
+    }
+
+    nav a{
+        display:block;
+        margin:10px 0;
+    }
+
+    .titulo{
+        font-size:28px;
+    }
+
+    .hero h2{
+        font-size:30px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="banner">
+
+    <div class="overlay">
+
+        <img src="mages/WhatsApp Image 2026-05-25 at 7.55.26 AM (1).jpeg" alt="Logo COBACH" class="logo">
+
+        <h1>CONSTRUCCIÓN</h1>
+
+        <p class="subtitulo">
+          Proyecto Escuela Comunidad
+      </p>
+
+        <p class="descripcion-banner">
+      Proyecto integral de infraestructura y educación vial enfocado para   mejorar y ordenar el entorno escolar de nuestra calle, garantizando la seguridad en los accesos para toda la comunidad escolar. </p>
+
+        <a href="#sobre" class="boton">
+            Ver Proyecto
+        </a>
+
+    </div>
+
+</header>
+
+<nav>
+
+    <a href="#sobre">Inicio</a>
+    <a href="#objetivos">Objetivos</a>
+    <a href="#actividades">Actividades</a>
+    <a href="#galeria">Galería</a>
+
+</nav>
+
+<section id="sobre">
+
+    <div class="hero">
+
+      <h2>Descripción del Proyecto</h2>
+
+        <p>
+          Esta iniciativa nace con el propósito de mejorar las condiciones viales y la infraestructura alrededor del área escolar. Mediante mediciones detalladas en las zonas de peligro, adecuaciones físicas del espacio y actividades de formación, se busca crear un entorno de traslado más seguro y funcional para estudiantes, docentes y familias.
+      </p>
+
+    </div>
+
+</section>
+
+<section id="objetivos">
+
+    <h2 class="titulo">Objetivos</h2>
+
+    <div class="card">
+
+        <ul>
+
+            <li><strong>Optimizar los tiempos de ascenso y descenso del alumnado&nbsp;</strong> </li>
+
+            <li><strong>Reducir la siniestralidad en el perimetro del plantel educativo</strong> </li>
+
+            <li><strong>incentvar la&nbsp;independencia de los estudiantes en sus trayectos&nbsp;&nbsp;</strong> </li>
+
+            <li><strong>&nbsp;Consolidar la cohesion social mediante la participacion de familias y autoridades en un objetivo compart</strong> </li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+<section id="actividades">
+
+    <h2 class="titulo">Actividades Realizadas</h2>
+
+    <div class="card">
+
+        <ul>
+
+            <li>Medición del área&nbsp;</li>
+
+            <li>Soluciones del área de&nbsp;riesgo</li>
+
+            <li>Demolición de banqueta de riesgo</li>
+
+            <li>Balizamiento de área de estacionamiento</li>
+
+            <li>Señalamiento Interno</li>
+
+            <li>Señalamiento de área de ascenso y descenso</li>
+
+            <li>Plática de Educación Vial</li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+<section id="galeria">
+
+    <h2 class="titulo">Galería</h2>
+
+    <div class="galeria">
+
+        <div class="foto">
+
+            <img src="mages/WhatsApp Image 2026-05-25 at 7.55.44 AM (1).jpeg" alt="Imagen 1">
+
+            <div class="descripcion">
+
+                <h3>Proceso</h3>
+
+                <p>
+              Demolición de banqueta&nbsp; </p>
+
+            </div>
+
+        </div>
+
+        <div class="foto">
+
+            <img src="mages/WhatsApp Image 2026-05-25 at 7.55.51 AM (1).jpeg" alt="Imagen 2">
+
+            <div class="descripcion">
+
+                <h3>Resultado</h3>
+
+                <p>
+                Resultado de la demolición&nbsp; </p>
+
+            </div>
+
+        </div>
+
+        <div class="foto">
+
+            <img src="mages/WhatsApp Image 2026-05-25 at 7.55.27 AM.jpeg" alt="Imagen 3">
+
+            <div class="descripcion">
+
+                <h3>Medición</h3>
+
+                <p>
+                  Medición del terreno
+              </p>
+
+            </div>
+
+        </div>
+
+    </div> </section>
+    
+<footer>
+
+    <p>
+        Colegio de Bachilleres del Estado de Sonora
+    </p>
+
+    <p>
+    Beaven Castillo, Blanco Rodriguez, Lopez Valenzuela, Orduño Zazueta, Romero Mireles&nbsp; </p>
+
+</footer>
+
+</body>
+</html>
